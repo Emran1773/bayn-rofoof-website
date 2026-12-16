@@ -1,0 +1,23 @@
+{
+  "name": "بين رفوف الكتب",
+  "short_name": "بين رفوف الكتب",
+  "description": "مساحة ثقافية تجمع محبي الكتب، وتفتح نوافذ المعرفة، وتسعى إلى بناء جيل قارئ واعٍ.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#242b29",
+  "theme_color": "#222725",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "assets/logos/baynrofoofalkotob.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "assets/logos/baynrofoofalkotob.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
