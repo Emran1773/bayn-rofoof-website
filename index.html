@@ -32,7 +32,80 @@
     .partner-card:last-child .partner-logo{background:#050505;padding:5px;object-fit:contain;box-shadow:inset 0 1px rgba(255,255,255,.16),0 8px 22px rgba(0,0,0,.14)}
     .platform-card{display:flex;flex-direction:column;align-items:flex-start}.platform-mark{height:68px;display:flex;align-items:center}.platform-logo{width:62px;height:62px;object-fit:contain;border-radius:14px}.platform-card .platform-name{direction:rtl;text-align:right;font-family:"Amiri",serif;font-size:27px;font-weight:400;margin:12px 0 0}.platform-name small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:12px;color:var(--muted);font-weight:500}.platform-brand{display:block;margin-bottom:3px;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.02em}.platform-card .platform-handle{margin:4px 0 0;font-size:12px}.platform-card .btn{margin-top:auto;align-self:flex-start}.platform-name+.btn,.platform-handle+.btn{margin-top:22px}.footer-social-link{display:flex;align-items:center;gap:8px;width:fit-content;border-radius:6px;transition:color .2s,transform .2s}.footer-social-link:hover{transform:translateX(-3px)}.footer-platform-logo{width:22px;height:22px;flex:none;object-fit:contain;border-radius:5px}.footer-links a:focus-visible{outline:3px solid #e8bc7c;outline-offset:3px}
     @media(max-width:899px){.partners-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.section{padding-block:62px}.partners-grid{grid-template-columns:1fr}.partner-card{min-height:0}.head-inner{min-height:76px}.hero-inner{padding-block:62px}.hero-art{min-height:320px}.footer-contact{font-size:12px}}
-  
+  /* Mobile-only navbar width & alignment fixes (320px–899px) without touching desktop */
+@media (max-width: 899px) {
+  .site-header {
+    max-width: 100%;
+  }
+  .site-header .wrap {
+    max-width: 100%;
+  }
+  .site-header .head-inner {
+    gap: 10px;
+    max-width: 100%;
+  }
+  .site-header .brand {
+    gap: 8px;
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .site-header .brand > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .site-header .head-actions {
+    gap: 6px;
+    margin-inline-start: auto;
+    flex-shrink: 0;
+  }
+  .site-header .head-actions .header-cta {
+    display: none;
+  }
+  .site-header .head-actions .icon-btn {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  }
+  .site-header .mobile-nav.open {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding: 12px 14px 18px;
+    max-width: 100%;
+  }
+  .site-header .mobile-nav a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: 9px 10px;
+    font-size: 12.5px;
+  }
+}
+@media (max-width: 360px) {
+  .site-header .head-inner {
+    gap: 6px;
+  }
+  .site-header .brand {
+    gap: 6px;
+  }
+  .site-header .brand img {
+    width: 42px;
+    height: 42px;
+  }
+  .site-header .brand span {
+    font-size: 17px;
+  }
+  .site-header .head-actions {
+    gap: 4px;
+  }
+  .site-header .head-actions .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+  .site-header .mobile-nav.open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+   
     /* Local Arabic typefaces */
     @font-face{font-family:"Thmanyah Sans";src:url("assets/fonts/thmanyahsans-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
     @font-face{font-family:"Thmanyah Sans";src:url("assets/fonts/thmanyahsans-Medium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
